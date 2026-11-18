@@ -13,3 +13,5 @@
 **9 Nov** — Startup is reporting the first download time even though I asked the player to wait for two segments.
 
 **14 Nov** — The two columns still match. I wanted to see if the next segment's complexity could change the decision.
+
+**18 Nov** - Put the network and playback tracks on the same clock. The football dip is easier to find now. Both policies still pick the same levels.
